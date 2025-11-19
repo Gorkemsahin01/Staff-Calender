@@ -1,0 +1,8 @@
+html, body, #root {
+  display: block !important;
+  height: auto !important;
+  width: 100% !important;
+  overflow-x: hidden;
+  margin: 0;
+  padding: 0;
+}

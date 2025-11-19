@@ -1,0 +1,127 @@
+
+.profile-calendar-container {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  padding: 32px;
+  max-width: 1400px;
+  margin: 0 auto;
+  width: 100%;
+}
+
+.profile-section {
+  background: #ffffff;
+  border-radius: 14px;
+  padding: 28px 32px;
+  box-shadow: 0 3px 18px rgba(0, 0, 0, 0.08);
+  display: flex;
+  align-items: center;
+}
+
+.profile-info h2 {
+  font-size: 1.7rem;
+  font-weight: 700;
+  margin: 0;
+  color: #1d1d1d;
+}
+
+.profile-info p {
+  margin: 4px 0 0;
+  font-size: 0.95rem;
+  color: #555;
+}
+
+.calendar-section {
+  background: #ffffff;
+  border-radius: 16px;
+  padding: 24px 32px;
+  box-shadow: 0 3px 22px rgba(0, 0, 0, 0.08);
+}
+
+.calendar-wrapper {
+  width: 100%;
+}
+
+
+.staff-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 18px;
+}
+
+.staff-list .staff {
+  padding: 6px 14px;
+  border-radius: 20px;
+  border: 1px solid #d0d0d0;
+  background: #fafafa;
+  color: #333;
+  font-size: 0.9rem;
+  transition: all 0.25s;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  font-weight: 500;
+}
+
+.staff-list .staff:hover {
+  background: #f0f0f0;
+}
+
+.staff-list .staff.active {
+  background: #4f46e5;
+  border-color: #4f46e5;
+  color: white;
+  box-shadow: 0 4px 12px rgba(79, 70, 229, 0.25);
+}
+
+.fc-daygrid-day-number {
+  font-weight: 600 !important;
+  color: #444 !important;
+}
+
+.highlightedPair {
+  border-bottom: 4px solid rgba(79, 70, 229, 0.6) !important;
+}
+
+
+.fc {
+  font-family: Inter, system-ui, sans-serif !important;
+}
+
+.fc-toolbar-title {
+  font-size: 1.4rem !important;
+  font-weight: 700 !important;
+}
+
+.fc-button {
+  border-radius: 8px !important;
+  padding: 6px 12px !important;
+  background: #4f46e5 !important;
+  border: none !important;
+}
+
+.fc-button:hover {
+  background: #4338ca !important;
+}
+
+.fc-event {
+  border-radius: 6px !important;
+  padding: 2px 6px !important;
+  font-size: 0.85rem !important;
+}
+
+
+@media (max-width: 768px) {
+  .profile-calendar-container {
+    padding: 16px;
+  }
+
+  .calendar-section {
+    padding: 16px;
+  }
+
+  .staff-list {
+    justify-content: center;
+  }
+}
